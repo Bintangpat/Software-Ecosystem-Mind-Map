@@ -1,0 +1,10 @@
+{
+  "description": "Explore a color-coded mind map of software development tools and technologies, helping developers and learners navigate the ecosystem and its key disciplines.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
